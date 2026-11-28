@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.2.0-alpha.16](https://github.com/dnviti/dentalcraft-app/compare/v0.2.0-alpha.15...v0.2.0-alpha.16) (2026-11-28)
+
+
+### Features
+
+* **workspace:** the border clear of the papillae, the space over the gum, the bridge between the teeth and the distal movement of the last teeth among the advanced parameters ([a053318](https://github.com/dnviti/dentalcraft-app/commit/a053318db842119b65aa0fdd78cd98eaf8179e1e))
+
+
+### Bug Fixes
+
+* authenticate the control bridge, keep the session on clock errors, re-verify updates ([a053318](https://github.com/dnviti/dentalcraft-app/commit/a053318db842119b65aa0fdd78cd98eaf8179e1e))
+* **deps:** move to core v0.3.0-alpha.10 and aligners v0.2.0-alpha.14 ([a053318](https://github.com/dnviti/dentalcraft-app/commit/a053318db842119b65aa0fdd78cd98eaf8179e1e))
+* **print:** read parts exactly, say what an unsupported island means, word the warnings in the app language ([a053318](https://github.com/dnviti/dentalcraft-app/commit/a053318db842119b65aa0fdd78cd98eaf8179e1e))
+* **view:** draw the aligner shown over the scan and the study model ([a053318](https://github.com/dnviti/dentalcraft-app/commit/a053318db842119b65aa0fdd78cd98eaf8179e1e))
+* **workspace:** Bite does not apply to a project with one arch ([a053318](https://github.com/dnviti/dentalcraft-app/commit/a053318db842119b65aa0fdd78cd98eaf8179e1e))
+* **workspace:** live step history, localised save errors, plan warnings and the collisions left shown in the inspector ([a053318](https://github.com/dnviti/dentalcraft-app/commit/a053318db842119b65aa0fdd78cd98eaf8179e1e))
+* **workspace:** say when an imported scan or a study model is not a clean solid ([a053318](https://github.com/dnviti/dentalcraft-app/commit/a053318db842119b65aa0fdd78cd98eaf8179e1e))
+* **workspace:** the four view toggles are always in the toolbar, off by default ([a053318](https://github.com/dnviti/dentalcraft-app/commit/a053318db842119b65aa0fdd78cd98eaf8179e1e))
+
 ## [0.2.0-alpha.15](https://github.com/dnviti/dentalcraft-app/compare/v0.2.0-alpha.14...v0.2.0-alpha.15) (2026-11-22)
 
 
